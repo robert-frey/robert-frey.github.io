@@ -1,0 +1,17 @@
+---
+title: "Home"
+---
+
+# 👋 Hi, I’m Robert Frey
+
+I specialize in **sports analytics**, focusing on **baseball and football data**, predictive modeling, and interactive dashboards.
+
+My portfolio showcases:
+- Data pipelines for sports data collection
+- College baseball analytics
+- Win probability models using Adjusted EPA/play
+- Visualization tools and dashboards in **R Shiny**
+
+Explore my projects below or connect with me on social media.
+
+[View Projects →](projects.qmd)

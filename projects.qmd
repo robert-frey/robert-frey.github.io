@@ -1,0 +1,21 @@
+---
+title: "Projects"
+---
+
+# Featured Projects
+
+## 🧮 YouTube Channel
+YouTube Channel that showcases teachings on sports analytics. Complete with tutorials in baseball, basketball, and football. 
+[View Channel](https://youtube.com/robertfrey40)
+
+---
+
+## ⚾ MLB Draft Analytics
+An interactive **R Shiny app** displaying how MLB teams draft picks by round, position, and slot value. 
+[Launch App]( https://robertlfrey.shinyapps.io/MLBDraftAnalytics/)
+
+---
+
+## 📈 collegebaseball R Package
+An R Package that acquires and analyzes **college baseball data** at all four-year levels.
+[Link to Github →](https://github.com/robert-frey/collegebaseball/tree/master)

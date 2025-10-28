@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About Me\nI’m a data analyst and developer with a passion for turning sports data into insight.\nI’ve built and maintained analytics systems across multiple sports: - 🏈 College Football: Win probability and opponent-adjusted EPA models\n- ⚾ Baseball: Returning production tracking, pitch metric comparisons, and performance visualization\n- 📊 Data Tools: Custom R Shiny apps, Streamlit dashboards, and predictive model pipelines\nMy work combines data storytelling with technical expertise in R, Python, SQL, and visualization."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact\nInterested in collaborating, tutoring, or consulting?\nYou can reach me through the following:\n📧 Email: rfrey22@gmail.com\n💼 LinkedIn: https://www.linkedin.com/in/robertlylefrey-19960227/\n🐦 Twitter/X: @RobertFrey40"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "👋 Hi, I’m Robert Frey\nI specialize in sports analytics, focusing on baseball and football data, predictive modeling, and interactive dashboards.\nMy portfolio showcases: - Data pipelines for sports data collection - College baseball analytics - Win probability models using Adjusted EPA/play - Visualization tools and dashboards in R Shiny\nExplore my projects below or connect with me on social media.\nView Projects →"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "YouTube Channel that showcases teachings on sports analytics. Complete with tutorials in baseball, basketball, and football. View Channel\n\n\n\n\nAn interactive R Shiny app displaying how MLB teams draft picks by round, position, and slot value. Launch App\n\n\n\n\nAn R Package that acquires and analyzes college baseball data at all four-year levels. Link to Github →"
+  }
+]
